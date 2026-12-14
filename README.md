@@ -1,2 +1,2 @@
 # framingham-heart-study
-streamlit app for our CVD prediction project
+Streamlit app for our CVD prediction project
